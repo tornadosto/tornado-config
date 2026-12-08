@@ -1,26 +1,27 @@
 {
-    "name": "@tornado/tornado-config",
-    "version": "2.0.0",
-    "main": "./lib/config.js",
-    "types": "./lib/index.d.ts",
-    "scripts": {
-        "build": "tsc"
-    },
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/tornado-dao/tornado-config.git"
-    },
-    "author": "Tornado Cash Team",
-    "license": "MIT",
-    "keywords": [
-        "Tornado",
-        "Tornado Cash"
-    ],
-    "files": [
-        "lib/*"
-    ],
-    "devDependencies": {
-        "@types/node": "^20.5.0",
-        "typescript": "^5.1.6"
-    }
+  "name": "@tornado/tornado-config",
+  "version": "2.0.0",
+  "main": "./lib/config.js",
+  "types": "./lib/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tornadosto/tornado-config.git"
+  },
+  "author": "Tornado Cash Team",
+  "license": "MIT",
+  "keywords": [
+    "Tornado",
+    "Tornado Cash"
+  ],
+  "files": [
+    "lib/*"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.5.0",
+    "typescript": "^5.1.6"
+  }
 }
